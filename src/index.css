@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap');
+
+:root {
+  --bg: #f2f5f9;
+  --text: #152238;
+  --muted: #5c6a7e;
+  --surface: #ffffff;
+  --accent: #0f766e;
+  --accent-soft: #d6f2ef;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  background:
+    radial-gradient(circle at 15% 20%, #dde9ff 0%, transparent 34%),
+    radial-gradient(circle at 90% 10%, #d8f8f3 0%, transparent 28%),
+    var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
